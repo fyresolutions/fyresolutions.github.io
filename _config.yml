@@ -1,8 +1,0 @@
-title: FYRE Solutions
-email: f***************@gmail.com
-baseurl: ""
-url: ""
-
-theme: minima
-plugins:
-  - jekyll-feed

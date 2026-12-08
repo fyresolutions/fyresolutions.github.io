@@ -1,4 +1,3 @@
-<!DOCTYPE html>
 <html lang="en" data-palette="forest">
 <head>
 <meta charset="utf-8">
